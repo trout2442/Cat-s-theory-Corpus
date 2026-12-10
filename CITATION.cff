@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you cite or audit the CAT'S Theory corpus or its Lean 4 formalization, please cite it as below."
+title: "CAT'S Theory: Master Research Corpus and Lean 4 Formal Verification"
+type: software
+authors:
+  - family-names: "Trout"
+    given-names: "Coty Austin"
+    orcid: "https://orcid.org/0009-0003-3401-8815"
+repository-code: "https://github.com/trout2442/Cat-s-theory-Corpus"
+keywords:
+  - "CAT'S Theory"
+  - "Triadic Coherence Invariant"
+  - "Meta-Ontology"
+  - "Lean 4"
+  - "Zero-Parameter Physics"
+  - "Torus Knot Topology"
+license: MIT
+references:
+  - type: book
+    title: "CAT'S Theory: The Structure of Reality"
+    edition: "3rd"
+    isbn: "979-8160469362"
+    year: 2026
+    authors:
+      - family-names: "Trout"
+        given-names: "Coty Austin"
+  - type: article
+    title: "SU(2)_30 QGP Hall Viscosity Preregistration and Master Experimental Kill-Sentence Adjudication Ledger"
+    doi: "10.5281/zenodo.25015662"
+    year: 2026
+    authors:
+      - family-names: "Trout"
+        given-names: "Coty Austin"
