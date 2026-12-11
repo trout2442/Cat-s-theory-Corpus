@@ -1,6 +1,6 @@
 name = "cats_core"
 version = "0.1.0"
-defaultTargets = ["CATSCore", "ModalLogic", "Predictions"]
+defaultTargets = ["CATSCore", "ModalLogic", "Predictions", "Couplings"]
 
 [[lean_lib]]
 name = "CATSCore"
@@ -10,3 +10,6 @@ name = "ModalLogic"
 
 [[lean_lib]]
 name = "Predictions"
+
+[[lean_lib]]
+name = "Couplings"
