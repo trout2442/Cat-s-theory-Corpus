@@ -1,6 +1,6 @@
 name = "cats_core"
 version = "0.1.0"
-defaultTargets = ["CATSCore", "ModalLogic", "Predictions", "Couplings", "FermionMasses"]
+defaultTargets = ["CATSCore", "ModalLogic", "Predictions", "Couplings", "FermionMasses", "Macroscopic", "MetaOntology"]
 
 [[lean_lib]]
 name = "CATSCore"
@@ -16,3 +16,9 @@ name = "Couplings"
 
 [[lean_lib]]
 name = "FermionMasses"
+
+[[lean_lib]]
+name = "Macroscopic"
+
+[[lean_lib]]
+name = "MetaOntology"
