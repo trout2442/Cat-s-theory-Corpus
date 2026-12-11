@@ -1,6 +1,9 @@
 name = "cats_core"
 version = "0.1.0"
-defaultTargets = ["CATSCore"]
+defaultTargets = ["CATSCore", "ModalLogic"]
 
 [[lean_lib]]
 name = "CATSCore"
+
+[[lean_lib]]
+name = "ModalLogic"
