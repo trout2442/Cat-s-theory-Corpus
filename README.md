@@ -1,11 +1,13 @@
 # CAT'S Theory Corpus — Machine-Verified Architecture & Zero-Parameter Derivations
 
 ![Lean 4](https://img.shields.io/badge/Lean%204-68%20Theorems%20%7C%200%20Custom%20Axioms-brightgreen)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25110050.svg)](https://doi.org/10.5281/zenodo.25110050)
 ![Free Parameters](https://img.shields.io/badge/Free%20Parameters-N__free%20%3D%200-blue)
 ![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3401--8815-A6CE39)
 
 **Author:** Coty Austin Trout  
 **ORCID:** [0009-0003-3401-8815](https://orcid.org/0009-0003-3401-8815)  
+**Software DOI:** [10.5281/zenodo.25110050](https://doi.org/10.5281/zenodo.25110050)  
 **Monograph:** *CAT'S Theory: The Structure of Reality* (3rd Edition, ISBN: `979-8160469362`)  
 **Archive:** 230+ DOI-stamped preprints on Zenodo & Academia.edu | 65 zero-parameter derivations  
 
@@ -105,6 +107,7 @@ All predictions below are locked by DOI timestamp prior to experimental adjudica
 ```text
 Cat-s-theory-Corpus/
 ├── README.md
+├── CITATION.cff
 └── lean/
     ├── lakefile.toml          # Build configuration certifying all 7 modules (68 theorems)
     ├── CATSCore.lean          # Module 1: Triadic invariant core, Pisano periods, T_CMB, δ_CP
@@ -120,6 +123,7 @@ Cat-s-theory-Corpus/
 
 ## Selected Corpus References (DOI-Stamped)
 
+* **Verified Codebase:** Trout, C. A. (2026). *CAT'S Theory Corpus: Lean 4 Machine-Verified Architecture and Zero-Parameter Derivations*. Zenodo. `https://doi.org/10.5281/zenodo.25110050`
 * **Monograph:** Trout, C. A. (2026). *CAT'S Theory: The Structure of Reality* (3rd ed.). ISBN `979-8160469362`.
 * **Foundations:** Trout, C. A. (2026). *Mathematical Foundations of the Torus Knot Architecture*. Zenodo. `https://doi.org/10.5281/zenodo.22029139`
 * **Structural Closure:** Trout, C. A. (2026). *The Nine Gates: Closure of the Torus Knot Architecture from the Triadic Invariant on S³*. Zenodo. `https://doi.org/10.5281/zenodo.21956593`
@@ -139,7 +143,9 @@ Cat-s-theory-Corpus/
   author       = {Trout, Coty Austin},
   title        = {{CAT'S Theory Corpus: Lean 4 Machine-Verified Architecture and Zero-Parameter Derivations}},
   year         = {2026},
-  url          = {[https://github.com/trout2442/Cat-s-theory-Corpus](https://github.com/trout2442/Cat-s-theory-Corpus)},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25110050},
+  url          = {[https://doi.org/10.5281/zenodo.25110050](https://doi.org/10.5281/zenodo.25110050)},
   note         = {ORCID: 0009-0003-3401-8815}
 }
 ```
