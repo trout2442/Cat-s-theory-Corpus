@@ -2,11 +2,16 @@ cff-version: 1.2.0
 message: "If you cite or audit the CAT'S Theory corpus or its Lean 4 formalization, please cite it as below."
 title: "CAT'S Theory: Master Research Corpus and Lean 4 Formal Verification"
 type: software
+version: "2.0.0"
+doi: "10.5281/zenodo.25110050"
+date-released: 2026-12-11
 authors:
   - family-names: "Trout"
     given-names: "Coty Austin"
     orcid: "https://orcid.org/0009-0003-3401-8815"
 repository-code: "https://github.com/trout2442/Cat-s-theory-Corpus"
+url: "https://doi.org/10.5281/zenodo.25110050"
+abstract: "Machine-verified Lean 4 formalization of CAT'S Theory (Coty's All-Encompassing Theory of Structure of Reality), a zero-free-parameter (N_free = 0) framework governed by the Triadic Coherence Invariant R = P x I x Pr != 0. Contains 68 kernel-verified theorems across 7 modules compiled with zero custom axioms and zero external library dependencies."
 keywords:
   - "CAT'S Theory"
   - "Triadic Coherence Invariant"
@@ -14,6 +19,10 @@ keywords:
   - "Lean 4"
   - "Zero-Parameter Physics"
   - "Torus Knot Topology"
+  - "Formal Verification"
+  - "Theorem Proving"
+  - "Modal Logic"
+  - "Hopf Fibration"
 license: MIT
 references:
   - type: book
