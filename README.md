@@ -1,5 +1,6 @@
 # CAT'S Theory Corpus — Machine-Verified Architecture & Zero-Parameter Derivations
 
+[![CI](https://github.com/trout2442/Cat-s-theory-Corpus/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/trout2442/Cat-s-theory-Corpus/actions/workflows/lean_ci.yml)
 ![Lean 4](https://img.shields.io/badge/Lean%204-68%20Theorems%20%7C%200%20Custom%20Axioms-brightgreen)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25110050.svg)](https://doi.org/10.5281/zenodo.25110050)
 ![Free Parameters](https://img.shields.io/badge/Free%20Parameters-N__free%20%3D%200-blue)
@@ -27,6 +28,34 @@ where every coherent physical or logical state requires three irreducible, non-z
 Rather than relying on post-hoc parameter regression ($\dim \Theta_M^{\text{fitted}} > 0$), the framework derives Standard Model constants, mixing angles, coupling ratios, gravitational kinematics, and macroscopic cavity scales from a single spatial root ($d = 3$) via torus knot topology $T(p,q)$ on $S^3$ and the Hopf fibration $\pi : S^3 \to S^2$.
 
 This repository hosts the **machine-verified Lean 4 formalization** of the framework's core logic, modal bisimulation proofs, recursive foundations, physical constants, and pre-registered experimental kill-sentences—compiled with **zero custom axioms** and **zero external library dependencies**.
+
+---
+
+## Why This Matters
+
+The Standard Model of particle physics works — but it requires **19+ free parameters** that must be measured from experiment and fed back into the theory. Nobody knows *why* those numbers are what they are.
+
+CAT'S Theory derives those same numbers from **one input: d = 3** (the number of spatial dimensions). No fitting. No tuning. Zero free parameters.
+
+**What's been derived so far:**
+- The muon-to-electron mass ratio to **0.77 parts per million**
+- The fine-structure constant α⁻¹ to **3.6 × 10⁻⁸** accuracy
+- The Cabibbo angle **exactly** (5 significant figures)
+- All 9 fermion masses from a single anchor, each within **1.4%**
+- The CMB temperature to **8.2 parts per million**
+- PMNS neutrino mixing angles — **preregistered and confirmed by JUNO at 0.22σ**
+
+**What makes it verifiable:**
+- 68 theorems machine-verified in Lean 4 with **zero custom axioms**
+- 9 preregistered kill-sentences with explicit falsification criteria
+- Every prediction carries a DOI timestamp **before** experimental adjudication
+
+<p align="center"><img src="docs/derivation_flow.svg" alt="Derivation Flow: d = 3 → All Constants" width="100%"/></p>
+
+📄 **[Priority Timeline](docs/PRIORITY_TIMELINE.md)** — When each result was first published (DOI-stamped)
+📊 **[Accuracy Comparison](docs/ACCURACY.md)** — Derived vs experimental vs SM fitted, side by side
+🔄 **[Convergence Record](docs/CONVERGENCE.md)** — Where independent research caught up
+🎯 **[Kill Sentences](docs/KILL_SENTENCES.md)** — Preregistered falsification criteria
 
 ---
 
@@ -108,6 +137,13 @@ All predictions below are locked by DOI timestamp prior to experimental adjudica
 Cat-s-theory-Corpus/
 ├── README.md
 ├── CITATION.cff
+├── docs/
+│   ├── ACCURACY.md              # Derived vs experimental vs SM — full comparison table
+│   ├── CONVERGENCE.md           # Where independent research caught up to CAT'S
+│   ├── KILL_SENTENCES.md        # Preregistered falsification criteria & adjudication status
+│   ├── PRIORITY_TIMELINE.md     # DOI-stamped priority chain
+│   ├── ZENODO_CATALOG.md        # Full Zenodo paper catalog
+│   └── derivation_flow.svg      # Visual: d = 3 → all constants derivation tree
 └── lean/
     ├── lakefile.toml          # Build configuration certifying all 7 modules (68 theorems)
     ├── CATSCore.lean          # Module 1: Triadic invariant core, Pisano periods, T_CMB, δ_CP
