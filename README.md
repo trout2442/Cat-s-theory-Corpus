@@ -1,7 +1,7 @@
 # CAT'S Theory Corpus — Machine-Verified Architecture & Zero-Parameter Derivations
 
 [![CI](https://github.com/trout2442/Cat-s-theory-Corpus/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/trout2442/Cat-s-theory-Corpus/actions/workflows/lean_ci.yml)
-![Lean 4](https://img.shields.io/badge/Lean%204-68%20Theorems%20%7C%200%20Custom%20Axioms-brightgreen)
+![Lean 4](https://img.shields.io/badge/Lean%204-73%20Verifications%20%7C%200%20Custom%20Axioms-brightgreen)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25110050.svg)](https://doi.org/10.5281/zenodo.25110050)
 ![Free Parameters](https://img.shields.io/badge/Free%20Parameters-N__free%20%3D%200-blue)
 ![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3401--8815-A6CE39)
@@ -59,7 +59,7 @@ CAT'S Theory derives those same numbers from **one input: d = 3** (the number of
 
 ---
 
-## Lean 4 Formal Verification Ledger (68 Theorems | 0 Custom Axioms)
+## Lean 4 Formal Verification Ledger (73 Verifications | 0 Custom Axioms)
 
 Every theorem in `lean/` is verified directly by the Lean 4 type-checking kernel and audited with `#print axioms` to confirm no `sorry`, custom axioms, or hidden assumptions appear anywhere in the proof tree.
 
@@ -72,7 +72,8 @@ Every theorem in `lean/` is verified directly by the Lean 4 type-checking kernel
 | **5. Fermion Masses** | `lean/FermionMasses.lean` | 13 | Resonance spectrum $R = J \cdot J^*$, saturation gap $45 - 40 = 5$, $(21/5)^{26/7}$ & $9^{26/7}$ mass bounds, $m_p/m_e = 1836$, pions ($273, 264$), Hopf vs. Casimir CP discriminant |
 | **6. Macroscopic & DCRC** | `lean/Macroscopic.lean` | 11 | Clifford torus $(1,1)$ Helmholtz mode ($73$), circumference ($39{,}858\text{ km}$), astronomical periods, tidal period, Clausius–Mossotti DEP branches, DCRC hardware specs |
 | **7. Meta-Ontology & Uniqueness** | `lean/MetaOntology.lean` | 10 | Universal self-refutation retorsion, mindless-twins irreducibility, Hopf weight Casimir reduction & symmetry, spin-statistics parity, $T(3,8)$ four-criteria filter, $273$ & $2912$ selection tests |
-| **Total** | **7 Modules** | **68** | **Kernel-Certified (`#print axioms` clean across all 68 theorems)** |
+| **8. Knuth's Card Puzzle** | `lean/KnuthPuzzle.lean` | 5 | Graeco-Latin square of order 4 (Euler 1782 / Knuth TAOCP): all rows & columns contain 4 ranks and 4 suits, all 16 pairs distinct. Computational `#eval` verification. [DOI: 10.5281/zenodo.25577350](https://doi.org/10.5281/zenodo.25577350) |
+| **Total** | **8 Modules** | **73** | **Kernel-Certified (`#print axioms` clean across all 68 theorems) + 5 computational verifications** |
 
 ---
 
@@ -152,7 +153,8 @@ Cat-s-theory-Corpus/
     ├── Couplings.lean         # Module 4: Ouroboros, Non-Regeneration, α⁻¹, Weinberg, CKM, Γ, gauge group
     ├── FermionMasses.lean     # Module 5: Resonance spectrum, dressing classifier, lepton/quark/hadron ratios
     ├── Macroscopic.lean       # Module 6: Clifford torus (1,1) mode, astronomical periods, DEP & DCRC specs
-    └── MetaOntology.lean      # Module 7: Retorsion, mindless twins, spin-statistics, T(3,8) uniqueness
+    ├── MetaOntology.lean      # Module 7: Retorsion, mindless twins, spin-statistics, T(3,8) uniqueness
+    └── KnuthPuzzle.lean       # Module 8: Graeco-Latin square (Knuth TAOCP) — 5 computational verifications (DOI: 10.5281/zenodo.25577350)
 ```
 
 ---
